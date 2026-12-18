@@ -1,0 +1,62 @@
+[OutputJobFile]
+Version=1.0
+
+[OutputGroup1]
+Name=CO2037_XiaoZhi_Micro.OutJob
+VariantName=MIC_DEFAULT
+OutputMedium1=Fabrication_Gerber_Drill
+OutputMedium1_Type=GeneratedFiles
+OutputMedium2=BOM_Output
+OutputMedium2_Type=GeneratedFiles
+OutputType1=Gerber
+OutputName1=Gerber Files
+OutputCategory1=Fabrication
+OutputDocumentPath1=Micro.PcbDoc
+OutputVariantName1=
+OutputEnabled1=1
+OutputEnabled1_OutputMedium1=1
+OutputEnabled1_OutputMedium2=0
+Configuration1_Name1=OutputConfigurationParameter1
+Configuration1_Item1=AddToAllPlots.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|CentrePlots=False|EmbeddedApertures=True|GerberUnit=Metric|LeadingAndTrailingZeroesMode=SuppressLeadingZeroes|NumberOfDecimals=4|OriginPosition=Relative|Plot.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray,16777217~1,16842751~1,16973830~1,16973831~1,16973832~1,16973833~1,16973834~1,16973835~1,16908289~1|PlotBoardProfile=True|PlotUsedDrillDrawingLayerPairs=False|PlotUsedDrillGuideLayerPairs=False|Record=GerberView|SoftwareArcs=False
+OutputType2=NC Drill
+OutputName2=NC Drill Files
+OutputCategory2=Fabrication
+OutputDocumentPath2=Micro.PcbDoc
+OutputVariantName2=
+OutputEnabled2=1
+OutputEnabled2_OutputMedium1=2
+OutputEnabled2_OutputMedium2=0
+Configuration2_Name1=OutputConfigurationParameter1
+Configuration2_Item1=Record=DrillView|Units=Metric|NumberOfDecimals=4|ZeroesMode=SuppressLeadingZeroes|OriginPosition=Relative|GenerateEIADrillFile=False|GenerateSeparatePlatedNonPlatedFiles=True
+OutputType3=BOM_PartType
+OutputName3=Bill of Materials
+OutputCategory3=Report
+OutputDocumentPath3=Micro.SchDoc
+OutputVariantName3=MIC_DEFAULT
+OutputEnabled3=1
+OutputEnabled3_OutputMedium1=0
+OutputEnabled3_OutputMedium2=1
+Configuration3_Name1=ColumnNameFormat
+Configuration3_Item1=CaptionAsName
+Configuration3_Name2=General
+Configuration3_Item2=OpenExported=False|AddToProject=False|ForceFit=False|NotFitted=True|Database=False|IncludePcbData=False|IncludeDocumentData=True|ShowExportOptions=False|TemplateFilename=|BatchMode=0
+Configuration3_Name3=GroupOrder
+Configuration3_Item3=Manufacturer Part Number=True|Comment=True
+Configuration3_Name4=SortOrder
+Configuration3_Item4=Designator=Up|Comment=Up
+Configuration3_Name5=VisibleOrder
+Configuration3_Item5=Designator=120|Quantity=60|Comment=120|Description=180|Footprint=160|Manufacturer=140|Manufacturer Part Number=160|Fitted=80
+
+[PublishSettings]
+OutputBasePath1=Project Outputs for CO2037_XiaoZhi_Micro\
+ReleaseManaged1=0
+OutputBasePath2=Project Outputs for CO2037_XiaoZhi_Micro\
+ReleaseManaged2=0
+
+[GeneratedFilesSettings]
+RelativeOutputPath1=Project Outputs for CO2037_XiaoZhi_Micro\
+AddToProject1=0
+OpenOutputs1=0
+RelativeOutputPath2=Project Outputs for CO2037_XiaoZhi_Micro\
+AddToProject2=0
+OpenOutputs2=0
